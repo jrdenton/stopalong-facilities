@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 1,
- "updatedAt": "2026-12-06T12:00:00Z",
+ "version": 2,
+ "updatedAt": "2026-12-06T13:23:32Z",
  "generatedBy": "Grok Bot for StopAlong",
  "attribution": {
   "osm": "Contains facility data derived from OpenStreetMap, (c) OpenStreetMap contributors, licensed under the Open Database Licence (ODbL) 1.0: https://www.openstreetmap.org/copyright",
@@ -12804,6 +12804,88 @@
    "matchRadiusM": 300,
    "lastChecked": "2026-12-06",
    "sourceNotes": "Open Charge Map site 481531 (position and chargers); facilities from OpenStreetMap within 300 m. OSM (Nominatim, queried 2026-12-06): OSM shows no coffee outlet within 300 m; OSM shows food outlets within 300 m. Chargers: Open Charge Map within 300 m (>=50 kW sites only)."
+  },
+  {
+   "id": "mk-coachway",
+   "name": "Milton Keynes Coachway",
+   "operator": "other",
+   "type": "rapid-hub",
+   "location": {
+    "road": "M1",
+    "junction": "J14",
+    "town": "Milton Keynes",
+    "postcode": "MK10 9RU"
+   },
+   "latitude": 52.0553,
+   "longitude": -0.6972,
+   "facilities": {
+    "toilets": true,
+    "coffee": null,
+    "food": null,
+    "shops": null
+   },
+   "facilityStates": {
+    "toilets": "confirmed",
+    "coffee": "unknown",
+    "food": "unknown",
+    "shops": "unknown"
+   },
+   "open24h": false,
+   "openingHours": "Mo-Su 08:15-17:00 (coach station building and toilets; chargers 24 hours)",
+   "accessibility": {
+    "disabledToilets": true,
+    "changingPlaces": null,
+    "radarKey": true,
+    "babyChanging": true
+   },
+   "brands": [],
+   "chargers": [
+    {
+     "ocmId": 127714,
+     "operator": "Ionity",
+     "maxKw": 350,
+     "plugs": [
+      "CCS (Type 2)"
+     ],
+     "points": 1,
+     "access": "Public",
+     "distanceM": 57
+    },
+    {
+     "ocmId": 113525,
+     "operator": "BP Pulse (UK)",
+     "maxKw": 50,
+     "plugs": [
+      "CCS (Type 2)",
+      "CHAdeMO",
+      "Type 2"
+     ],
+     "points": null,
+     "access": "Public",
+     "distanceM": 46
+    },
+    {
+     "ocmId": 31265,
+     "operator": "BP Pulse (UK)",
+     "maxKw": 50,
+     "plugs": [
+      "CCS (Type 2)",
+      "CHAdeMO",
+      "Type 2"
+     ],
+     "points": null,
+     "access": "Public",
+     "distanceM": 60
+    }
+   ],
+   "ocmIds": [
+    127714,
+    113525,
+    31265
+   ],
+   "matchRadiusM": 300,
+   "lastChecked": "2026-12-06",
+   "sourceNotes": "Hand-entered 2026-12-06. Toilets on site (male, female, accessible with RADAR key, baby change) per the AccessAble access guide for Milton Keynes Coach Station (accessable.co.uk) and the Zapmap site listing; toilets only open in staffed hours 08:15-17:00 daily (National Express station page). Coffee, food and shops not confirmed (a kiosk is mentioned), so left unknown. Chargers from Open Charge Map (Ionity 127714; BP Pulse 113525, 31265)."
   }
  ]
 }
