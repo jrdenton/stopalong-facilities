@@ -2,7 +2,7 @@
 
 The app downloads `facilities.json` from GitHub Pages. Edit it, validate it, push it. No app update is needed.
 
-Public file: https://<github-user>.github.io/stopalong-facilities/facilities.json
+Public file: https://jrdenton.github.io/stopalong-facilities/facilities.json
 
 ## How James asks for a change
 Tell Grok Bot, in plain words, for example:
@@ -25,3 +25,9 @@ Tell Grok Bot, in plain words, for example:
 - `brands`: list of `{name, type}` where type is coffee, food, shop, fuel or other.
 - `chargers`: networks on site (Open Charge Map id, operator, max kW, plugs).
 - Keep the OpenStreetMap ODbL attribution in the file.
+
+## Where things live
+- Repo: https://github.com/jrdenton/stopalong-facilities (public, branch `main`)
+- Pages URL (the app reads this): https://jrdenton.github.io/stopalong-facilities/facilities.json
+- Raw URL: https://raw.githubusercontent.com/jrdenton/stopalong-facilities/main/facilities.json
+- The app also carries a bundled copy of the file as a first-run fallback, so a big change should also be copied into the app's `StopAlong/Resources/FacilitiesSeed.json` at the next app build.
